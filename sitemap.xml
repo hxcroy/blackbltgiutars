@@ -1,27 +1,143 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://blackbeltguitars.vercel.app/</loc>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/logo.svg</image:loc>
+      <image:title>לוגו Black Belt Guitars - מעבדת גיטרות בכפר יונה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work1.svg</image:loc>
+      <image:title>סטאפ ותיקון גיטרה חשמלית של שכטר בצבע שחור עם עיטורים, במעבדת Black Belt Guitars בכפר יונה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work2.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של פנדר בגימור בלונד על שולחן העבודה במעבדה בכפר יונה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work3.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של פנדר בגימור סאנברסט, תחזוקה ותיקון גיטרות בכפר יונה ונתניה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work4.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של גיבסון בגוון יין עם גשר ביגסבי במעבדת Black Belt Guitars</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work5.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית חלולה של אפיפון בצבעי דגל בריטניה, מעבדת גיטרות בכפר יונה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work6.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של אייבנז עם גשר פלויד רוז וטופ פליימי, איזון גשר צף בכפר יונה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work7.svg</image:loc>
+      <image:title>סטאפ לגיטרת בס של פנדר בגימור חום טבעי במעבדת Black Belt Guitars בכפר יונה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work8.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של דן אנדרסון בגימור חום במעבדת גיטרות בכפר יונה ועמק חפר</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work9.svg</image:loc>
+      <image:title>סטאפ וטיפול בגיטרה אקוסטית של מרטין במעבדת Black Belt Guitars בכפר יונה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work10.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של פנדר בצבע שחור, כיוון אקשן ואינטונציה בכפר יונה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work11.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של גיבסון בצבע צ&#x27;רי על שולחן העבודה במעבדה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work12.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של פנדר בגימור סאנברסט, תחזוקה שוטפת לגיטרות בשרון</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work13.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של ימאהה בצבע לבן עם גשר פלויד רוז במעבדה בכפר יונה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work14.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של גיבסון בגימור גולדטופ במעבדת Black Belt Guitars</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work15.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של אייבנז בצבע שחור, תיקון ותחזוקת גיטרות בכפר יונה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work16.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של פנדר בגימור סאנברסט במעבדת גיטרות בכפר יונה ונתניה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work17.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של גיבסון בגימור גולדטופ על שולחן העבודה במעבדה בכפר יונה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work18.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של שכטר בצבע אדום עם פסים שחורים וגשר פלויד רוז</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work19.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של פנדר בגימור סאנברסט עם טופ פליימי במעבדה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work20.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של גיבסון בגימור צ&#x27;רי סאנברסט במעבדת Black Belt Guitars בכפר יונה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work21.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של גיבסון בגוון יין עם פיקאפי P90 במעבדה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work22.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של פנדר בצבע אדום, סטאפ מלא תוך 24-48 שעות בכפר יונה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work23.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של שרבל בצבע שחור מט במעבדת גיטרות בכפר יונה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work24.svg</image:loc>
+      <image:title>סטאפ לגיטרה חשמלית של G&amp;L בגימור סאנברסט במעבדת Black Belt Guitars</image:title>
+    </image:image>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://blackbeltguitars.vercel.app/setup-netanya.html</loc>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work6.svg</image:loc>
+      <image:title>סטאפ לגיטרה ללקוחות מנתניה - אייבנז במעבדת Black Belt Guitars בכפר יונה</image:title>
+    </image:image>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://blackbeltguitars.vercel.app/setup-emek-hefer.html</loc>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work7.svg</image:loc>
+      <image:title>סטאפ לגיטרת בס פנדר ללקוחות מעמק חפר במעבדת Black Belt Guitars</image:title>
+    </image:image>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://blackbeltguitars.vercel.app/setup-kfar-yona.html</loc>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work17.svg</image:loc>
+      <image:title>סטאפ לגיטרה בכפר יונה - גיבסון</image:title>
+    </image:image>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://blackbeltguitars.vercel.app/setup-price.html</loc>
+    <image:image>
+      <image:loc>https://blackbeltguitars.vercel.app/images/work1.svg</image:loc>
+      <image:title>מחיר סטאפ לגיטרה - שכטר במעבדת Black Belt Guitars</image:title>
+    </image:image>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
